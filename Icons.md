@@ -1,5 +1,4 @@
 | Accessibility       |
-| ------------------- |
 | Achievement         |
 | Actions             |
 | Ad                  |
