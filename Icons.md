@@ -1,4 +1,5 @@
-| ---------------------- |
+| HPE Icons           |
+| ------------------- |
 | Accessibility       |
 | Achievement         |
 | Actions             |
