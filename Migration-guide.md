@@ -54,8 +54,8 @@ If your project imports icons as React components (for example, from a shared pa
 | Legacy Name | New Name | Status | Notes |
 |--------------|-----------|--------|-------|
 | `FormCheckmark ` | `Checkmark` | 🔁 Remapped | Removed scaled set |
-| `LineChart` | `ChartLine` | 🔁 Remapped | Naming convention leading with usage |
-| `CaretRightFill` | `CaretRight` | 🔁 Remapped | Removed fill set to standadize |
+| `LineChart` | `ChartLine` | 🔁 Remapped | Naming convention re-ordered to help grouping & discoverability  |
+| `CaretRightFill` | `CaretRight` | 🔁 Remapped | Removed fill set to standardize usage |
 | `Facebook` | - | ⚠️ Deprecated | Removed — not a glyph icon |
 | `Grommet` | - | ⚠️ Deprecated | Removed — not a glyph icon |
 | - | `CloudComputer` | 🌟 New | Added to existing set|
