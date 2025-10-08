@@ -1,6 +1,7 @@
 # Usage
 
 Icons used within React + Grommet projects can be imported via:
+
 `import { ICON_NAME } from '@hpe-design/icons-grommet';`
 
 
