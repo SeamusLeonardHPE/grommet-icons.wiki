@@ -1,10 +1,10 @@
-# Icons removed from Grommet to HPE icon set
+# Icons removed from Grommet icon library.
 
-## Brand badges
+***
 
-
-| AdobeCreativeCloud |
+| Brand badges       |
 | ------------------ |
+| AdobeCreativeCloud |
 | Amazon             |
 | Amex               |
 | Android            |
@@ -117,11 +117,12 @@
 | Zoom               |
 
 
-## Glyphs
+***
 
 
-| BlockQuote             |
+| Glyphs                 |
 | ---------------------- |
+| BlockQuote             |
 | Bold                   |
 | BottomCorner           |
 | Capacity               |
