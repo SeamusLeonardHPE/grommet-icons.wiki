@@ -13,7 +13,7 @@ Some icons remain unchanged, others are deprecated, and several have been remapp
 ## 1. Migration Summary
 
 | Category | Description | Action Required |
-|-----------|--------------|-----------------|
+|---------------|--------------|-----------------|
 | ✅ **No change** | Icon name and purpose are identical between libraries. | Repoint library — existing imports will continue to work. |
 | ⚠️ **Deprecated** | Icon is removed with no direct replacement. | Review each use; replace with a suitable semantic or visual alternative where appropriate. Request help from the DS team if no candidate is found. |
 | 🔁 **Remapped** | Icon name or glyph meaning has changed. | Update import paths and component references according to the mapping table provided. |
