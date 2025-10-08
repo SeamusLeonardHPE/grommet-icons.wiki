@@ -8,13 +8,18 @@ Icons used within React + Grommet projects can be imported via:
 
 `import { BatteryEmpty } from 'hpe-icons';`
 
-## Icon updates
-
- HPE Icons has removed all brand glyphs and reduced the number of icons from the grommet icons set.
 
 ## Notable changes
 
-The status icon set has been merged into a single 'fill' style set with the following Grommet status icons removed
+### Icon removals
+
+HPE Icons has removed all brand logos.
+
+### Icon remapping
+
+The status icon set has been merged into a single 'fill' style that replaces the previous default 'outline' style.
+
+The following icons have been remapped.
 
 * StatusCriticalSmall > StatusCritical
 * StatusDisabledSmall > StatusDisabled
