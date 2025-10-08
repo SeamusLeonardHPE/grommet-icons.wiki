@@ -1,6 +1,6 @@
 # Icons removed from Grommet icon library.
 
-***
+## Logos
 
 | Brand badges       |
 | ------------------ |
@@ -119,6 +119,7 @@
 
 ***
 
+## Icons
 
 | Glyphs                 |
 | ---------------------- |
