@@ -385,7 +385,7 @@ If your project imports icons as React components (for example, from a shared pa
 | Impact                 | Impact              | ✅ Unchanged           |                  |
 | Inbox                  | Inbox               | ✅ Unchanged           |                  |
 | Indicator              |                     | 🔁 Remapped           | Location         |
-| Info                   | Info                | ✅ Unchanged           |                  |
+| Info                   |                     | 🔁 Remapped           | Bulb             |
 | Inherit                | Inherit             | ✅ Unchanged           |                  |
 | InProgress             | InProgress          | ✅ Unchanged           |                  |
 | Insecure               | Insecure            | ✅ Unchanged           |                  |
